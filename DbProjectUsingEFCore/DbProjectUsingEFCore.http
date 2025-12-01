@@ -1,0 +1,6 @@
+@DbProjectUsingEFCore_HostAddress = http://localhost:5022
+
+GET {{DbProjectUsingEFCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
